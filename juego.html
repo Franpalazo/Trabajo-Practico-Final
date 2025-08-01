@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./imagenes/logo.png">
+    <title>Proyecto-Final</title>
+</head>
+<body class="scroll-index">
+    <header id="juego">
+        <h1>JUGUEMOS UN POCO</h1>
+        <nav>
+            <a  href='index.html' id="svgContenedor"></a>
+            <ul class="menu">
+                <li class="item"><a class='link' href='historia.html'>HISTORIA</a></li>
+                <li class="item"><a class='link' href='juego.html'>JUGUEMOS</a></li>
+            </ul>    
+        </nav>
+    </header>
+    <main>
+        <h2 class="titulo">Armemos el rompecabezas y veamos que imagen es...</h2>
+
+        <section class="rompecabezas">
+            <div id="mensaje"></div>  
+            <div id="seccion1">
+                <!-- Imagen a la izquierda - Agrego draggable a las imagenes para poder arrestarlos-->
+                <img class="imagenes" id="imagen1" src="./imagenes/rompe1.png"/>
+              
+                <!-- Cajas -->
+                <div class="cajas">
+                    <div class="caja" id="cajasoltar1">
+                        <p>Arrastre y suelte la imágene aquí</p>
+                    </div>
+                    <div class="caja" id="cajasoltar2">
+                        <p>Arrastre y suelte la imágene aquí</p>
+                    </div>
+                    <div class="caja" id="cajasoltar3">
+                        <p>Arrastre y suelte la imágene aquí</p>
+                    </div>
+                </div>
+                <!-- Imagen a la derecha -->
+                <img class="imagenes" id="imagen2" src="./imagenes/Rompe2.png"/>
+                <!-- Imagen debajo -->
+                <div class="debajo">
+                <img class="imagenes" id="imagen3" src="./imagenes/Rompe3.png"/>
+                </div>
+        </section> 
+  
+    </main>
+
+    
+    <Footer class="footerReinicio">
+         <button onclick="reinicio()" class="botonReinicio">Reiniciar</button>
+    </Footer>
+    <script src="script.js"></script>
+</body>
+</html>
